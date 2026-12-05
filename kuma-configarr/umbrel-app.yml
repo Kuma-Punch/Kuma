@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: kuma-cconfigarr
+name: configarr
+tagline: Configarr é uma ferramenta de configuração
+icon: https://raw.githubusercontent.com/Kuma-Punch/kuma/main/kuma-configarr/configarr-icon.svg
+category: Development
+version: "1.0.0"
+port: 9230
+description: >-
+  Configarr é uma ferramenta de código aberto para gerenciamento e sincronização automática de configurações em aplicações da suíte *arr (como Sonarr, Radarr, Lidarr e Readarr). ⁠
+
+  You can also add newlines!
+
+developer: Kuma
+website: https://github.com/Kuma-Punch/Kuma
+submitter: Kuma-Punch
+submission: https://github.com/Kuma-Punch/Kuma
+repo: https://github.com/Kuma-Punch/Kuma
+support: https://github.com/Kuma-Punch/Kuma/issues
+gallery:
+  - https://i.imgur.com/yyVG0Jb.jpeg
+  - https://i.imgur.com/yyVG0Jb.jpeg
+  - https://i.imgur.com/yyVG0Jb.jpeg
+releaseNotes: >-
+  Add what's new in the latest version of your app here.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
