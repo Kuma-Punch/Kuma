@@ -1,5 +1,7 @@
 manifestVersion: 1
 id: kuma-configarr
+storage:
+  dataRoot: data
 name: configarr
 tagline: Configarr é uma ferramenta de configuração
 icon: https://raw.githubusercontent.com/Kuma-Punch/Kuma/refs/heads/master/kuma-configarr/configarr-icon.svg
