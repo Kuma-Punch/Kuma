@@ -1,9 +1,21 @@
 version: "3.7"
-
 services:
-  server:
-    image: docker.io/configarr/configarr:latest@sha256:7dcce2a8517f4f9424ce7e198cfd9e3e3779ce499127b8f56668b00f885b9120
-     restart: on-failure
-    network_mode: host
-      volumes:
-      - ${APP_DATA_DIR}/data:/app/data
+  app_proxy:
+    environment:
+      APP_HOST: kuma-configarr_configarr_1
+      APP_PORT: 5001
+
+  configarr:
+    image: ghcr.io/raydak-labs/configarr:latest
+    restart: on-failure
+    environment:
+      - TZ=America/Sao_Paulo
+      - SONARR_URL=http://sonarr_server_1:8989
+      - SONARR_API_KEY=${SONARR_API_KEY}
+      - RADARR_URL=http://radarr_server_1:7878
+      - RADARR_API_KEY=${RADARR_API_KEY}
+    volumes:
+      - ${APP_DATA_DIR}/config:/app/config
+    # Roda em loop: executa o sync a cada 6h
+    command: >
+      sh -c "while true; do configarr; sleep 21600; done"

@@ -1,0 +1,25 @@
+# config.yml (edite em data/config/ via SSH)
+sonarr:
+  instance1:
+    base_url: !env SONARR_URL
+    api_key: !env SONARR_API_KEY
+    quality_definition:
+      type: series
+      include:
+        - template: sonarr-quality
+    custom_formats:
+      - template: sonarr-cf
+      - template: sonarr-cf-4k
+
+radarr:
+  instance1:
+    base_url: !env RADARR_URL
+    api_key: !env RADARR_API_KEY
+    quality_definition:
+      type: movie
+      include:
+        - template: radarr-quality
+        - template: radarr-quality-4k
+    custom_formats:
+      - template: radarr-cf
+      - template: radarr-cf-4k
