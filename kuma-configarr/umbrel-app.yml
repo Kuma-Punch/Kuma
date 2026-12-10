@@ -9,4 +9,4 @@ description: |
   Sincroniza custom formats e quality profiles do TRaSH Guides
   com suas instâncias de Sonarr e Radarr.
   Edite o config.yml em data/config/ e reinicie o app.
-icon: data/icon.png
+icon: https://raw.githubusercontent.com/Kuma-Punch/Kuma/master/kuma-configarr/icon.png
